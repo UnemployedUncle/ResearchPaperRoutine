@@ -8,9 +8,9 @@
   "versioned_source_url": "https://arxiv.org/pdf/2609.00006v1",
   "current_session_id": "HE-01",
   "current_session_status": "prepared_not_completed",
-  "prepared_date": "2026-12-02",
-  "current_lesson_path": "routine/prepared/2026-12-02_HE-01.md",
-  "current_lesson_commit": "796667fd43988c72ced1dca24fba4fb9f073e459",
+  "prepared_date": "2026-12-03",
+  "current_lesson_path": "routine/prepared/2026-12-03_HE-01.md",
+  "current_lesson_commit": "477345ee490b298cd1e1da2285e094275407b000",
   "last_confirmed_session_id": null,
   "confirmed_at": null,
   "confirmation_evidence": null,
@@ -20,31 +20,30 @@
   "next_session_status": "requires_HE-01_completion_confirmation",
   "unresolved_questions": [
     "HE-01 실제 독서 완료 여부 미확인",
-    "기업용 Agent 설계에서 개발 프레임워크의 재사용 범위와 직접 검증해야 할 실행 환경의 책임을 어떻게 구분할 것인가?"
+    "모델을 고정하고 Harness 변경의 효과를 검증할 때 어떤 실행 지표와 비교 조건을 통제할 것인가?"
   ],
   "selection_updated_on": "2026-11-15",
   "selection_reason": "Explicit user request to proceed with arXiv:2609.00006 instead of the current RAG reading.",
   "source_verification": {
     "status": "primary_versioned_pdf_text_and_pages_verified",
-    "checked_on": "2026-12-02",
+    "checked_on": "2026-12-03",
     "primary_text_url": "https://arxiv.org/html/2609.00006v1",
     "versioned_read_url": "https://arxiv.org/pdf/2609.00006v1",
     "verified_pdf_url": "https://arxiv.org/pdf/2609.00006v1",
     "bibliographic_url": "https://arxiv.org/abs/2609.00006v1",
     "checked_sections": [
-      "2.1 Definition and Genealogy — printed page 3",
-      "2.2 What a Harness Is Not — printed pages 3–4"
+      "15.6 Threats to Validity — printed pages 66–67"
     ],
     "pdf_images_verified": true,
     "pdf_pages_inspected_zero_based": [
-      2,
-      3
+      65,
+      66
     ],
     "pdf_pages_inspected_printed": [
-      3,
-      4
+      66,
+      67
     ],
-    "notes": "Direct PDF open failed; official versioned abstract PDF link succeeded (83 pages). Screenshots and matching HTML checked. Figure 1 reserved for HE-02."
+    "notes": "Direct PDF open failed; official versioned abstract PDF link succeeded (83 pages). Screenshots and matching HTML checked."
   },
   "reading_route": {
     "HE-01": "Harness definition and boundaries: Abstract, section 1 opening, sections 2.1 and 2.2; brief scope check at section 15.6.",
@@ -81,13 +80,13 @@
       }
     }
   ],
-  "state_note": "2026-12-02: README and eight v3 prompts reviewed; Dec 1 delivery result, state and targeted completion search compared; no explicit HE-01 completion or skip found. Daily material saved and exact readback verified; previous_papers unchanged. Delivery pending.",
+  "state_note": "2026-12-03: README and eight v3 prompts reviewed; Dec 2 delivery result, state, and targeted completion search compared. No explicit HE-01 completion or skip found. Daily material saved and exact readback verified; previous_papers unchanged. Delivery pending.",
   "preparation_delivery_status": {
     "prepared": true,
     "delivered": false,
     "user_read_confirmed": false,
-    "prepared_date": "2026-12-02",
+    "prepared_date": "2026-12-03",
     "delivered_at": null,
-    "material_path": "routine/prepared/2026-12-02_HE-01.md"
+    "material_path": "routine/prepared/2026-12-03_HE-01.md"
   }
 }
