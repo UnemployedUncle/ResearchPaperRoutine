@@ -8,9 +8,9 @@
   "versioned_source_url": "https://arxiv.org/pdf/2609.00006v1",
   "current_session_id": "HE-01",
   "current_session_status": "prepared_not_completed",
-  "prepared_date": "2026-12-06",
-  "current_lesson_path": "routine/prepared/2026-12-06_HE-01.md",
-  "current_lesson_commit": "23e8dd31e9305f65739e746972f2df578bad5741",
+  "prepared_date": "2026-12-07",
+  "current_lesson_path": "routine/prepared/2026-12-07_HE-01.md",
+  "current_lesson_commit": "c8d5d0d31b248bbd0fcb0f85e7713608b018913b",
   "last_confirmed_session_id": null,
   "confirmed_at": null,
   "confirmation_evidence": null,
@@ -20,20 +20,20 @@
   "next_session_status": "requires_HE-01_completion_confirmation",
   "unresolved_questions": [
     "HE-01 실제 독서 완료 여부 미확인",
-    "Agent PoC의 구조적 코드에서 운영 가능한 실행 환경으로 전환할 때 어떤 실행·권한·복구 증거를 인수 기준으로 삼을 것인가?"
+    "기업용 Agent의 업무 분배 계층과 실제 실행 계층 사이에 권한, 실패 상태, 완료 판정의 책임을 어떻게 나눌 것인가?"
   ],
   "selection_updated_on": "2026-11-15",
   "selection_reason": "Explicit user request to proceed with arXiv:2609.00006 instead of the current RAG reading.",
   "source_verification": {
     "status": "primary_v1_pdf_text_and_pages_verified",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "primary_text_url": "https://arxiv.org/html/2609.00006v1",
     "versioned_read_url": "https://arxiv.org/pdf/2609.00006v1",
-    "verified_pdf_url": "https://arxiv.org/pdf/2609.00006",
+    "verified_pdf_url": "https://arxiv.org/pdf/2609.00006v1",
     "bibliographic_url": "https://arxiv.org/abs/2609.00006",
     "checked_sections": [
       "2.1 Definition and Genealogy — printed page 3",
-      "2.2 What a Harness Is Not — printed page 4"
+      "2.2 What a Harness Is Not — printed page 4, fourth boundary case"
     ],
     "pdf_images_verified": true,
     "pdf_pages_inspected_zero_based": [
@@ -44,7 +44,7 @@
       3,
       4
     ],
-    "notes": "Direct versioned PDF, HTML, and abstract open failed. Official unversioned abstract lists only v1 submission; linked 83-page PDF explicitly identifies v1; linked HTML resolves to v1. Checked screenshots and matching HTML."
+    "notes": "Direct versioned PDF and HTML access succeeded; 83 pages, screenshots checked; arXiv registration confirms v1 and July 15 submission."
   },
   "reading_route": {
     "HE-01": "Harness definition and boundaries: Abstract, section 1 opening, sections 2.1 and 2.2; brief scope check at section 15.6.",
@@ -81,13 +81,13 @@
       }
     }
   ],
-  "state_note": "2026-12-06: README and eight v3 prompts reviewed; Dec 5 result, state and targeted user confirmation search compared. No explicit HE-01 completion or skip found. Daily material saved and exact readback verified; previous_papers unchanged. Delivery pending.",
+  "state_note": "2026-12-07: README and eight v3 prompts reviewed; Dec 6 result, state, targeted user confirmation search compared. No explicit HE-01 completion or skip found. Daily material saved and exact readback verified; previous_papers unchanged. Delivery pending.",
   "preparation_delivery_status": {
     "prepared": true,
     "delivered": false,
     "user_read_confirmed": false,
-    "prepared_date": "2026-12-06",
+    "prepared_date": "2026-12-07",
     "delivered_at": null,
-    "material_path": "routine/prepared/2026-12-06_HE-01.md"
+    "material_path": "routine/prepared/2026-12-07_HE-01.md"
   }
 }
