@@ -8,9 +8,9 @@
   "versioned_source_url": "https://arxiv.org/pdf/2609.00006v1",
   "current_session_id": "HE-01",
   "current_session_status": "prepared_not_completed",
-  "prepared_date": "2026-12-17",
-  "current_lesson_path": "routine/prepared/2026-12-17_HE-01.md",
-  "current_lesson_commit": "406e1e7e4cff176f40d7aa7dbe8118f93de54780",
+  "prepared_date": "2026-12-18",
+  "current_lesson_path": "routine/prepared/2026-12-18_HE-01.md",
+  "current_lesson_commit": "b9a0dba7190b061f2428d42a70443ff98228a868",
   "last_confirmed_session_id": null,
   "confirmed_at": null,
   "confirmation_evidence": null,
@@ -23,13 +23,14 @@
     "프레임워크를 사용한 Agent에서 공통 실행 환경의 책임을 어떻게 명세하고 검증할 것인가?",
     "동일 LLM과 동일 업무 데이터에서 Harness 변경의 효과를 어떻게 독립적으로 측정할 것인가?",
     "프롬프트의 행동 지침을 설정으로 옮길 때 실제 실행 차단까지 어떻게 보장하고 검증할 것인가?",
-    "Agent 실행 환경과 평가 환경을 분리할 때 독립적인 업무 성공 판정 기준을 어떻게 설계할 것인가?"
+    "Agent 실행 환경과 평가 환경을 분리할 때 독립적인 업무 성공 판정 기준을 어떻게 설계할 것인가?",
+    "최소 실행 골격에서 운영 가능한 Harness로 전환하기 위한 추가 요건과 수용 기준은 무엇인가?"
   ],
   "selection_updated_on": "2026-11-15",
   "selection_reason": "Explicit user request to proceed with arXiv:2609.00006 instead of the current RAG reading.",
   "source_verification": {
     "status": "primary_v1_pdf_html_and_pages_verified",
-    "checked_on": "2026-12-17",
+    "checked_on": "2026-12-18",
     "primary_text_url": "https://arxiv.org/html/2609.00006v1",
     "versioned_read_url": "https://arxiv.org/pdf/2609.00006v1",
     "verified_pdf_url": "https://arxiv.org/pdf/2609.00006v1",
@@ -37,7 +38,7 @@
     "checked_sections": [
       "Abstract — printed page 1",
       "2.1 Definition and Genealogy — printed page 3",
-      "2.2 What a Harness Is Not — printed page 4, third bullet",
+      "2.2 What a Harness Is Not — printed page 4, first bullet",
       "15.6 Threats to Validity — printed page 66, first substantive paragraph"
     ],
     "pdf_images_verified": true,
@@ -53,7 +54,7 @@
       4,
       66
     ],
-    "notes": "Official 83-page v1 PDF, matching HTML and versioned abstract; detailed Figure 1/Table 1 reading deferred to HE-02."
+    "notes": "Official 83-page v1 PDF, matching HTML and versioned abstract; page images 1, 3, 4, 66 inspected. Figure 1/Table 1 detailed reading deferred."
   },
   "reading_route": {
     "HE-01": "Harness definition and boundaries: Abstract, section 1 opening, sections 2.1 and 2.2; brief scope check at section 15.6.",
@@ -90,13 +91,13 @@
       }
     }
   ],
-  "state_note": "2026-12-17: README and eight v3 prompts reviewed; Dec 16 completed run and existing state compared; targeted completion search found no explicit confirmation or skip (Dot search unavailable). Lesson exact readback verified. Previous papers unchanged. Delivery pending.",
+  "state_note": "2026-12-18: README and eight v3 prompts reviewed; latest completed run and existing state compared; targeted completion search found no explicit confirmation or skip (Dot search unavailable; previous result truncated). Lesson exact readback verified. Previous papers unchanged. Delivery pending.",
   "preparation_delivery_status": {
     "prepared": true,
     "delivered": false,
     "user_read_confirmed": false,
-    "prepared_date": "2026-12-17",
+    "prepared_date": "2026-12-18",
     "delivered_at": null,
-    "material_path": "routine/prepared/2026-12-17_HE-01.md"
+    "material_path": "routine/prepared/2026-12-18_HE-01.md"
   }
 }
