@@ -8,9 +8,9 @@
   "versioned_source_url": "https://arxiv.org/pdf/2609.00006v1",
   "current_session_id": "HE-01",
   "current_session_status": "prepared_not_completed",
-  "prepared_date": "2026-12-20",
-  "current_lesson_path": "routine/prepared/2026-12-20_HE-01.md",
-  "current_lesson_commit": "de3c47365dd70b4c1d84ed8143bfa752a443ee4d",
+  "prepared_date": "2026-12-21",
+  "current_lesson_path": "routine/prepared/2026-12-21_HE-01.md",
+  "current_lesson_commit": "3608f1dcc5231ec58241532c92717aac9ae0850e",
   "last_confirmed_session_id": null,
   "confirmed_at": null,
   "confirmation_evidence": null,
@@ -32,31 +32,28 @@
   "selection_reason": "Explicit user request to proceed with arXiv:2609.00006 instead of the current RAG reading.",
   "source_verification": {
     "status": "primary_v1_pdf_html_and_pages_verified",
-    "checked_on": "2026-12-20",
+    "checked_on": "2026-12-21",
     "primary_text_url": "https://arxiv.org/html/2609.00006v1",
     "versioned_read_url": "https://arxiv.org/pdf/2609.00006v1",
     "verified_pdf_url": "https://arxiv.org/pdf/2609.00006v1",
     "bibliographic_url": "https://arxiv.org/abs/2609.00006v1",
     "checked_sections": [
-      "Abstract — printed page 1",
-      "1 Introduction — printed page 2",
       "2.1 Definition and Genealogy — printed page 3",
-      "15.6 Threats to Validity — printed page 66"
+      "2.2 What a Harness Is Not — printed page 4",
+      "15.6 Threats to Validity — printed page 66 first substantive paragraph"
     ],
     "pdf_images_verified": true,
     "pdf_pages_inspected_zero_based": [
-      0,
-      1,
       2,
+      3,
       65
     ],
     "pdf_pages_inspected_printed": [
-      1,
-      2,
       3,
+      4,
       66
     ],
-    "notes": "Direct versioned PDF open initially failed; official versioned abstract PDF link resolved successfully to 83-page v1. HTML and abstract checked. Mandatory reading pages 1–2; figure/table detailed reading deferred."
+    "notes": "Direct versioned PDF, HTML and abstract opened successfully. Mandatory reading: page 3 definition and page 66 first substantive paragraph of 15.6. Figure 1 and Table 1 detailed reading deferred."
   },
   "reading_route": {
     "HE-01": "Harness definition and boundaries: Abstract, section 1 opening, sections 2.1 and 2.2; brief scope check at section 15.6.",
@@ -93,13 +90,13 @@
       }
     }
   ],
-  "state_note": "2026-12-20: December 19 completed run (partially truncated) and state compared; README and eight v3 prompts reviewed; no explicit user completion or skip found (targeted search, Dot unavailable). Lesson saved and exact readback verified. Prior paper records preserved. Delivery pending.",
+  "state_note": "2026-12-21: December 20 completed result and state compared; README and eight v3 prompts reviewed; no explicit HE-01 completion or skip found (targeted user-response search, Dot unavailable). Lesson saved and exact readback verified. Prior paper records preserved. Delivery pending.",
   "preparation_delivery_status": {
     "prepared": true,
     "delivered": false,
     "user_read_confirmed": false,
-    "prepared_date": "2026-12-20",
+    "prepared_date": "2026-12-21",
     "delivered_at": null,
-    "material_path": "routine/prepared/2026-12-20_HE-01.md"
+    "material_path": "routine/prepared/2026-12-21_HE-01.md"
   }
 }
