@@ -8,9 +8,9 @@
   "versioned_source_url": "https://arxiv.org/pdf/2609.00006v1",
   "current_session_id": "HE-01",
   "current_session_status": "prepared_not_completed",
-  "prepared_date": "2026-12-23",
-  "current_lesson_path": "routine/prepared/2026-12-23_HE-01.md",
-  "current_lesson_commit": "e8b8a59ab52df5a2614e43d23554296da5c60739",
+  "prepared_date": "2026-12-24",
+  "current_lesson_path": "routine/prepared/2026-12-24_HE-01.md",
+  "current_lesson_commit": "038b34fe9e92d775a952368181a2006017719448",
   "last_confirmed_session_id": null,
   "confirmed_at": null,
   "confirmation_evidence": null,
@@ -32,14 +32,14 @@
   "selection_reason": "Explicit user request to proceed with arXiv:2609.00006 instead of the current RAG reading.",
   "source_verification": {
     "status": "primary_v1_pdf_html_and_pages_verified",
-    "checked_on": "2026-12-23",
+    "checked_on": "2026-12-24",
     "primary_text_url": "https://arxiv.org/html/2609.00006v1",
     "versioned_read_url": "https://arxiv.org/pdf/2609.00006v1",
     "verified_pdf_url": "https://arxiv.org/pdf/2609.00006v1",
     "bibliographic_url": "https://arxiv.org/abs/2609.00006v1",
     "checked_sections": [
-      "2.1 Definition and Genealogy — printed page 3 italic definition",
-      "2.2 What a Harness Is Not — printed page 4 third bullet (evaluation harness)",
+      "2.1 Definition and Genealogy — printed page 3 italic definition and closing part of next paragraph",
+      "2.2 What a Harness Is Not — printed page 4 four boundary cases",
       "15.6 Threats to Validity — printed page 66 first substantive paragraph"
     ],
     "pdf_images_verified": true,
@@ -53,7 +53,7 @@
       4,
       66
     ],
-    "notes": "Direct versioned PDF first failed; official abstract PDF link succeeded (83 pages). HTML and abstract checked. Printed pages 3, 4, 66 screenshots inspected. Figure 1 detailed reading deferred."
+    "notes": "Direct official PDF, HTML and abstract succeeded; initial public search irrelevant. Figure 1 detailed reading deferred."
   },
   "reading_route": {
     "HE-01": "Harness definition and boundaries: Abstract, section 1 opening, sections 2.1 and 2.2; brief scope check at section 15.6.",
@@ -90,13 +90,13 @@
       }
     }
   ],
-  "state_note": "2026-12-23: December 22 completed result and state compared; README and eight v3 prompts read; no explicit HE-01 completion or skip found in targeted user-response search (Dot search unavailable). Focus narrowed to execution vs evaluation. Lesson saved and exact readback verified. Prior paper records preserved. Delivery pending.",
+  "state_note": "2026-12-24: December 23 completed result and state compared; README and all eight v3 prompts read. No explicit HE-01 completion or skip found in targeted response search (Dot search unavailable). Four boundary cases recap selected; lesson saved and exact readback verified. Prior paper records preserved. Delivery pending.",
   "preparation_delivery_status": {
     "prepared": true,
     "delivered": false,
     "user_read_confirmed": false,
-    "prepared_date": "2026-12-23",
+    "prepared_date": "2026-12-24",
     "delivered_at": null,
-    "material_path": "routine/prepared/2026-12-23_HE-01.md"
+    "material_path": "routine/prepared/2026-12-24_HE-01.md"
   }
 }
