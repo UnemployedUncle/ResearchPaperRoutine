@@ -8,9 +8,9 @@
   "versioned_source_url": "https://arxiv.org/pdf/2609.00006v1",
   "current_session_id": "HE-01",
   "current_session_status": "prepared_not_completed",
-  "prepared_date": "2026-12-24",
-  "current_lesson_path": "routine/prepared/2026-12-24_HE-01.md",
-  "current_lesson_commit": "038b34fe9e92d775a952368181a2006017719448",
+  "prepared_date": "2026-12-25",
+  "current_lesson_path": "routine/prepared/2026-12-25_HE-01.md",
+  "current_lesson_commit": "92c22db700608d4cc88582e1d8f5b7fb18112813",
   "last_confirmed_session_id": null,
   "confirmed_at": null,
   "confirmation_evidence": null,
@@ -26,34 +26,35 @@
     "Agent 실행 환경과 평가 환경을 분리할 때 독립적인 업무 성공 판정 기준을 어떻게 설계할 것인가?",
     "최소 실행 골격에서 운영 가능한 Harness로 전환하기 위한 추가 요건과 수용 기준은 무엇인가?",
     "상위 Orchestrator와 개별 Agent Harness의 상태·실행 권한·실패 복구 책임을 어디에서 분리할 것인가?",
-    "공통 Harness와 업무별 Agent의 경계를 어떻게 정하고 재사용 효과를 검증할 것인가?"
+    "공통 Harness와 업무별 Agent의 경계를 어떻게 정하고 재사용 효과를 검증할 것인가?",
+    "코딩 Harness에서 관찰된 프레임워크·코드 임베딩 검색의 부재가 기업 문서 Agent에서도 유효한 설계 근거인가?"
   ],
   "selection_updated_on": "2026-11-15",
   "selection_reason": "Explicit user request to proceed with arXiv:2609.00006 instead of the current RAG reading.",
   "source_verification": {
     "status": "primary_v1_pdf_html_and_pages_verified",
-    "checked_on": "2026-12-24",
+    "checked_on": "2026-12-25",
     "primary_text_url": "https://arxiv.org/html/2609.00006v1",
     "versioned_read_url": "https://arxiv.org/pdf/2609.00006v1",
     "verified_pdf_url": "https://arxiv.org/pdf/2609.00006v1",
     "bibliographic_url": "https://arxiv.org/abs/2609.00006v1",
     "checked_sections": [
-      "2.1 Definition and Genealogy — printed page 3 italic definition and closing part of next paragraph",
-      "2.2 What a Harness Is Not — printed page 4 four boundary cases",
-      "15.6 Threats to Validity — printed page 66 first substantive paragraph"
+      "Abstract — printed page 1, second paragraph",
+      "1 Introduction — printed page 2, paragraphs 2, 3 and 5",
+      "15.6 Threats to Validity — printed page 66, first substantive paragraph"
     ],
     "pdf_images_verified": true,
     "pdf_pages_inspected_zero_based": [
-      2,
-      3,
+      0,
+      1,
       65
     ],
     "pdf_pages_inspected_printed": [
-      3,
-      4,
+      1,
+      2,
       66
     ],
-    "notes": "Direct official PDF, HTML and abstract succeeded; initial public search irrelevant. Figure 1 detailed reading deferred."
+    "notes": "Direct official PDF, HTML and abstract succeeded; initial search irrelevant. Figure 1 detailed reading deferred."
   },
   "reading_route": {
     "HE-01": "Harness definition and boundaries: Abstract, section 1 opening, sections 2.1 and 2.2; brief scope check at section 15.6.",
@@ -90,13 +91,13 @@
       }
     }
   ],
-  "state_note": "2026-12-24: December 23 completed result and state compared; README and all eight v3 prompts read. No explicit HE-01 completion or skip found in targeted response search (Dot search unavailable). Four boundary cases recap selected; lesson saved and exact readback verified. Prior paper records preserved. Delivery pending.",
+  "state_note": "2026-12-25: December 24 completed result and state compared; README and all eight v3 prompts read. Targeted user response search found no explicit HE-01 completion or skip; Dot search unavailable. Abstract and Introduction focus on limits of two observed absences selected; lesson exact readback verified. Prior paper records preserved. Delivery pending.",
   "preparation_delivery_status": {
     "prepared": true,
     "delivered": false,
     "user_read_confirmed": false,
-    "prepared_date": "2026-12-24",
+    "prepared_date": "2026-12-25",
     "delivered_at": null,
-    "material_path": "routine/prepared/2026-12-24_HE-01.md"
+    "material_path": "routine/prepared/2026-12-25_HE-01.md"
   }
 }
