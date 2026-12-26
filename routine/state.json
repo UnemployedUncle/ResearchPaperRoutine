@@ -8,9 +8,9 @@
   "versioned_source_url": "https://arxiv.org/pdf/2609.00006v1",
   "current_session_id": "HE-01",
   "current_session_status": "prepared_not_completed",
-  "prepared_date": "2026-12-26",
-  "current_lesson_path": "routine/prepared/2026-12-26_HE-01.md",
-  "current_lesson_commit": "db7d6b4f1bf89b70a8a60312b0607f76578a60f1",
+  "prepared_date": "2026-12-27",
+  "current_lesson_path": "routine/prepared/2026-12-27_HE-01.md",
+  "current_lesson_commit": "d3970a4ef6a154465ebd8bdc24d6ac7a4adb23c0",
   "last_confirmed_session_id": null,
   "confirmed_at": null,
   "confirmation_evidence": null,
@@ -33,14 +33,14 @@
   "selection_reason": "Explicit user request to proceed with arXiv:2609.00006 instead of the current RAG reading.",
   "source_verification": {
     "status": "primary_v1_pdf_html_and_pages_verified",
-    "checked_on": "2026-12-26",
+    "checked_on": "2026-12-27",
     "primary_text_url": "https://arxiv.org/html/2609.00006v1",
     "versioned_read_url": "https://arxiv.org/pdf/2609.00006v1",
     "verified_pdf_url": "https://arxiv.org/pdf/2609.00006v1",
     "bibliographic_url": "https://arxiv.org/abs/2609.00006v1",
     "checked_sections": [
       "2.1 Definition and Genealogy — printed page 3, italic definition",
-      "2.2 What a Harness Is Not — printed page 4, first item",
+      "2.2 What a Harness Is Not — printed page 4, fourth and second items",
       "15.6 Threats to Validity — printed page 66, first substantive paragraph"
     ],
     "pdf_images_verified": true,
@@ -91,13 +91,13 @@
       }
     }
   ],
-  "state_note": "2026-12-26: December 25 completed result and current state compared; README and all eight v3 prompts read. Targeted user response search found no explicit HE-01 completion or skip; Dot search unavailable. HE-01 scaffold vs shipped runtime focus selected. Lesson exact readback verified. Prior paper records preserved. Delivery pending.",
+  "state_note": "2026-12-27: HE-01 orchestration boundary supplement added as a separate dated file; original and prior revisions preserved. Official v1 PDF, HTML, and pages 3, 4, 66 verified; README and eight v3 prompts checked. No new reading session created.",
   "preparation_delivery_status": {
     "prepared": true,
     "delivered": false,
     "user_read_confirmed": false,
-    "prepared_date": "2026-12-26",
+    "prepared_date": "2026-12-27",
     "delivered_at": null,
-    "material_path": "routine/prepared/2026-12-26_HE-01.md"
+    "material_path": "routine/prepared/2026-12-27_HE-01.md"
   }
 }
