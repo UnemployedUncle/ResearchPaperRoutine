@@ -8,9 +8,9 @@
   "versioned_source_url": "https://arxiv.org/pdf/2609.00006v1",
   "current_session_id": "HE-01",
   "current_session_status": "prepared_not_completed",
-  "prepared_date": "2026-12-30",
-  "current_lesson_path": "routine/prepared/2026-12-30_HE-01.md",
-  "current_lesson_commit": "7c19f53aa3a1c6b4964864196f098d8c1b1f85a6",
+  "prepared_date": "2026-12-31",
+  "current_lesson_path": "routine/prepared/2026-12-31_HE-01.md",
+  "current_lesson_commit": "41948dcf750dfacd9af79ff0b01d4765042c9d00",
   "last_confirmed_session_id": null,
   "confirmed_at": null,
   "confirmation_evidence": null,
@@ -33,15 +33,15 @@
   "selection_reason": "Explicit user request to proceed with arXiv:2609.00006 instead of the current RAG reading.",
   "source_verification": {
     "status": "primary_v1_pdf_html_and_pages_verified",
-    "checked_on": "2026-12-30",
+    "checked_on": "2026-12-31",
     "primary_text_url": "https://arxiv.org/html/2609.00006v1",
     "versioned_read_url": "https://arxiv.org/pdf/2609.00006v1",
-    "verified_pdf_url": "https://arxiv.org/pdf/2609.00006",
+    "verified_pdf_url": "https://arxiv.org/pdf/2609.00006v1",
     "bibliographic_url": "https://arxiv.org/abs/2609.00006v1",
     "checked_sections": [
-      "2.1 Definition and Genealogy — printed page 3, italic definition",
-      "2.2 What a Harness Is Not — printed page 4, second and third items",
-      "15.6 Threats to Validity — printed page 66, first substantive paragraph"
+      "2.1 Definition and Genealogy — printed page 3",
+      "2.2 What a Harness Is Not — printed page 4, third item",
+      "15.6 Threats to Validity — printed page 66, first two paragraphs"
     ],
     "pdf_images_verified": true,
     "pdf_pages_inspected_zero_based": [
@@ -54,7 +54,7 @@
       4,
       66
     ],
-    "notes": "Direct versioned PDF URL failed; official registration lists v1 and linked PDF explicitly marks v1. Official HTML v1 accessed; PDF screenshots 3, 4, 66 inspected."
+    "notes": "Direct versioned PDF open returned an error; the official registration's PDF link retrieved the same fixed version and screenshots. HTML v1 and README plus eight v3 prompts reviewed."
   },
   "reading_route": {
     "HE-01": "Harness definition and boundaries: Abstract, section 1 opening, sections 2.1 and 2.2; brief scope check at section 15.6.",
@@ -91,13 +91,13 @@
       }
     }
   ],
-  "state_note": "2026-12-30: separate dated HE-01 supplement on approval binding to data version and concurrent change; earlier materials preserved. README and eight v3 prompts reviewed. No new reading session created.",
+  "state_note": "2026-12-31: separate dated HE-01 supplement on independent evaluation and distinguishing safe blocking from task completion. Earlier materials preserved. No new reading session created.",
   "preparation_delivery_status": {
     "prepared": true,
     "delivered": false,
     "user_read_confirmed": false,
-    "prepared_date": "2026-12-30",
+    "prepared_date": "2026-12-31",
     "delivered_at": null,
-    "material_path": "routine/prepared/2026-12-30_HE-01.md"
+    "material_path": "routine/prepared/2026-12-31_HE-01.md"
   }
 }
